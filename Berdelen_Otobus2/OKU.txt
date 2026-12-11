@@ -1,0 +1,12 @@
+BERDELEN OTOBÜS v0.2 (Windows)
+
+1) Zip'e sağ tık > "Tümünü ayıkla"
+2) OYNA.bat dosyasına çift tıkla (açılmazsa index.html'yi Chrome veya Edge ile aç)
+
+Kurulum ve internet gerekmez.
+Takılırsa: oyunda K tuşu (düşük kalite) ve diğer sekmeleri kapat.
+
+Tuşlar: ok tuşları/WASD sürüş, X geri vites, Boşluk el freni, R veya 0-3 retarder,
+C kamera, H korna, N gece, K kalite, M ses, P duraklat
+Antep'te çevre yolu: kavşaktan önce sola ayrıl (otogara uğramaz, puan almaz)
+Hedef: otogarda yeşil alanda dur. Şanlıurfa > Gaziantep > Osmaniye
